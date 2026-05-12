@@ -1,0 +1,32 @@
+# Gouravi Dental Clinic - Robots.txt
+# https://www.smilecare.in
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.smilecare.in/sitemap.xml
+
+# Allow crawling of all pages
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /doctors
+Allow: /appointment
+Allow: /contact
+Allow: /gallery
+Allow: /testimonials
+Allow: /faq
+Allow: /blog

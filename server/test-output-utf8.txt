@@ -1,0 +1,65 @@
+﻿1. Checking available slots for d1 on 2026-05-01...
+node : (node:23476) 
+[DEP0040] 
+DeprecationWarning: The 
+`punycode` module is 
+deprecated. Please use a 
+userland alternative 
+instead.
+At line:1 char:1
++ node test-booking.js > 
+test-output.txt 2>&1; cat 
+test-output.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: ((  
+  node:23476) [D...nati   
+ ve instead.:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+(Use `node 
+--trace-deprecation ...` 
+to show where the warning 
+was created)
+
+C:\Users\Aradhya\Downloads
+\smilecare-portal\server\n
+ode_modules\node-fetch\lib
+\index.js:273
+				return 
+Body.Promise.reject(new 
+FetchError(`invalid json 
+response body at 
+${_this2.url} reason: 
+${err.message}`, 
+'invalid-json'));
+				                      
+     ^
+FetchError: invalid json 
+response body at http://lo
+calhost:5000/api/available
+-slots?date=2026-05-01&doc
+torId=d1 reason: 
+Unexpected token '<', 
+"<!DOCTYPE "... is not 
+valid JSON
+    at C:\Users\Aradhya\Do
+wnloads\smilecare-portal\s
+erver\node_modules\node-fe
+tch\lib\index.js:273:32
+    at process.processTick
+sAndRejections (node:inter
+nal/process/task_queues:10
+3:5)
+    at async test (C:\User
+s\Aradhya\Downloads\smilec
+are-portal\server\test-boo
+king.js:18:14) {
+  type: 'invalid-json'
+}
+
+Node.js v24.13.1
